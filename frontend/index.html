@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mainCont">
+        <div class="inputVal">
+            <input type="text" id="inpt" placeholder="enter name">
+        </div>
+
+        <div class="btns">
+            <button id="loadBtn">Load Students</button>
+            <button id="activeBtn">Active</button>
+            <button id="inactiveBtn">Inactive</button>
+        </div>
+
+        <p id="total">Total Students: 0</p>
+        <p id="msg"></p>
+
+        <div class="box">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll</th>
+                        <th>Name</th>
+                        <th>Course</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
